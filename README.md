@@ -1,35 +1,55 @@
 # 👋 Hello! I'm Thisuka Kodithuwakku
 
 💡 Electronics | 🤖 Robotics | 📡 IoT | 🧠 AI Enthusiast  
-🎓 Undergraduate at University of Moratuwa — ENTC  
+🎓 Undergraduate at University of Moratuwa — ENTC (Electronic and Telecommunication Engineering)
 
 ---
 
-## 🚀 Projects
-🧠 [Leaf Detection Model](https://github.com/TNKodi/Leaf-Detection.git) — detect and classify leaves using a deep learning model
+## 🚀 Featured Projects
 
+### ☀️ Solar Energy and IoT
+| Project | What it does | Built with |
+|---|---|---|
+| [**Solar Power Monitoring APIs**](https://github.com/TNKodi/GP_ALL_Services) | Four REST APIs that calculate expected solar power and energy losses, and connect to an IoT dashboard | Python, FastAPI, pvlib, ThingsBoard |
+| [**PV Power Prediction**](https://github.com/TNKodi/PV-Power-Prediction) | Predicts solar plant output with a physics model and a faster regression model | Python, JavaScript, pvlib |
+| [**Solar Irradiance Comparison**](https://github.com/TNKodi/Green-Power-MagicBit) | Compares satellite and weather data with ground sensors in Sri Lanka | Python, pandas, Kalman filter |
+
+### 🧠 Machine Learning and Computer Vision
+| Project | What it does | Result |
+|---|---|---|
+| [**CFLOW-AD**](https://github.com/TNKodi/CFLOW-AD) | Finds product defects after training only on good products | 94.1% average AUROC on 11 MVTec AD classes |
+| [**Drone and Bird Detection**](https://github.com/TNKodi/IEEE-VIP-CUP-2025) | YOLO11 detector made for the IEEE VIP Cup 2025 | 0.970 mAP50 |
+| [**Pupil Dynamics**](https://github.com/TNKodi/Pupil-Dynamics-for-Cognitive-Insights) | Classifies healthy people and patients from pupil size signals | 29 of 30 test subjects correct |
+| [**Laser Heating Surrogate**](https://github.com/TNKodi/SurrogateMeltPool_DL-FYP) | Final-year project: predicts metal temperature under several laser spots | In progress |
+| [**Leaf Detection**](https://github.com/TNKodi/Leaf-Detection) | Detects and classifies leaves with a deep learning model | |
+
+### 🤖 Robotics and Electronics
+| Project | What it does | Built with |
+|---|---|---|
+| [**RoboGames Maze Solver**](https://github.com/TNKodi/RoboGames) | Simulated e-puck robot that visits coloured walls in a maze, in order | Python, Webots, PID control |
+| [**Analog Line Follower**](https://github.com/TNKodi/Analog-Line-Follower) | Line-following robot made only with analog parts, using 19 op-amps | Analog electronics |
 
 ---
 
 ## 🛠️ Tech Stack
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+**Languages:**
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=yellow)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Verilog](https://img.shields.io/badge/Verilog-blue?style=flat-square)
-![ESP32](https://img.shields.io/badge/ESP32-4E4E4E?style=flat-square)
-![Jetson Nano](https://img.shields.io/badge/Jetson_Nano-76B900?style=flat-square&logo=nvidia)
+
+**AI and data:**
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+**APIs, IoT and hardware:**
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Node-RED](https://img.shields.io/badge/Node--RED-8F0000?style=flat-square&logo=node-red)
+![ESP32](https://img.shields.io/badge/ESP32-4E4E4E?style=flat-square)
+![Jetson Nano](https://img.shields.io/badge/Jetson_Nano-76B900?style=flat-square&logo=nvidia&logoColor=white)
 
 ---
 
 ## 📈 GitHub Stats
 
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=TNkodi&show_icons=true&theme=radical)
-
----
-
-## 📫 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/yourprofile)  
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:your_email@gmail.com)
-
----
+![Thisuka's GitHub stats](https://github-readme-stats.vercel.app/api?username=TNKodi&show_icons=true&theme=radical)
