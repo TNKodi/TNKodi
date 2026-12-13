@@ -11,7 +11,7 @@
 | Project | What it does | Built with |
 |---|---|---|
 | [**Solar Power Monitoring APIs**](https://github.com/TNKodi/GP_ALL_Services) | Four REST APIs that calculate expected solar power and energy losses, and connect to an IoT dashboard | Python, FastAPI, pvlib, ThingsBoard |
-| [**PV Power Prediction**](https://github.com/TNKodi/PV-Power-Prediction) | Predicts solar plant output with a physics model and a faster regression model | Python, JavaScript, pvlib |
+| [**PV Power Prediction**](https://github.com/TNKodi/PV-Power-Prediction) | Predicts solar plant output with a physics model and a faster regression model. Team project with [L0rd008](https://github.com/L0rd008) | Python, JavaScript, pvlib |
 | [**Solar Irradiance Comparison**](https://github.com/TNKodi/Green-Power-MagicBit) | Compares satellite and weather data with ground sensors in Sri Lanka | Python, pandas, Kalman filter |
 
 ### 🧠 Machine Learning and Computer Vision
